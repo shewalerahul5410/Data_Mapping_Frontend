@@ -36,3 +36,57 @@
     transform: rotate(360deg);
   }
 }
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f9;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #1e293b;
+  color: white;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+}
+
+.dropdown-section select {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+.dropdown-section button {
+  padding: 8px 15px;
+  background: #3b82f6;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.upload-box {
+  padding: 40px;
+  text-align: center;
+}
+
+.view-page {
+  padding: 30px;
+}
+
+.column-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.column-item {
+  padding: 10px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

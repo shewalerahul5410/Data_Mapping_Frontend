@@ -1,0 +1,30 @@
+.filter-card {
+  border-radius: 15px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.filter-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.custom-select {
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.custom-select:focus {
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.4);
+  border-color: #0d6efd;
+}
+
+.action-btn {
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  transform: scale(1.05);
+}
